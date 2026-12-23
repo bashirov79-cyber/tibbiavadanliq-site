@@ -3,7 +3,7 @@
 > Tibb müəssisələri (klinika, xəstəxana, müəssisə tibb məntəqəsi və s.) üçün tibbi avadanlıq kataloqu. Lazım olan məhsulları siyahıya əlavə edib bir sorğu ilə kommersiya təklifi almaq olar. MEDİGROUP LLC, Bakı, Azərbaycan.
 > Каталог медицинского оборудования для клиник, больниц и медпунктов предприятий. Коммерческое предложение по списку — одним запросом. Баку, Азербайджан.
 
-Dillər / Языки: Azərbaycan dili (https://tibbiavadanliq.az/), русский (https://tibbiavadanliq.az/ru/). Məhsul sayı: 365. Tam kataloq: https://tibbiavadanliq.az/kataloq.html
+Dillər / Языки: Azərbaycan dili (https://tibbiavadanliq.az/), русский (https://tibbiavadanliq.az/ru/). Məhsul sayı: 356. Tam kataloq: https://tibbiavadanliq.az/kataloq.html
 
 ## Müəssisə növləri / Типы учреждений
 - [Həkim kabineti və poliklinika / Кабинет врача и поликлиника](https://tibbiavadanliq.az/hekim-kabineti.html): Müayinə otağının gündəlik işi üçün: stetoskoplar, diaqnostika alətləri, müayinə masası, işıq və kiçik cihazlar.
@@ -23,7 +23,6 @@ Dillər / Языки: Azərbaycan dili (https://tibbiavadanliq.az/), русск�
 - [İşıqlar və lupalar / Светильники и лупы](https://tibbiavadanliq.az/isiqlar-ve-lupalar.html): Müayinə və kiçik cərrahiyyə üçün LED işıqlar, lupalar, baş güzgüləri və diaqnostik fənərlər.
 - [Elektrocərrahiyyə / Электрохирургия](https://tibbiavadanliq.az/elektrocerrahiyye.html): Koaqulyatorlar və onların elektrodları, forsepsləri və kabelləri.
 - [Anatomik modellər / Анатомические модели](https://tibbiavadanliq.az/anatomik-modeller.html): Tədris və təlim üçün skeletlər, orqan modelləri və məşq manikenləri.
-- [Tibb çantaları / Медицинские сумки](https://tibbiavadanliq.az/tibb-cantalari.html): Həkim və feldşer üçün dəri və sintetik tibb çantaları.
 - [Alkotester və narkotest / Алкотестеры и наркотесты](https://tibbiavadanliq.az/alkotester-ve-narkotest.html): Peşəkar alkotesterlər, narkotesterlər və onların sərf materialları.
 
 ## Şərtlər / Условия
