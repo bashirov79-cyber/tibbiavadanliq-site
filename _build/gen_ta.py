@@ -60,12 +60,12 @@ class Site:
     def _tokenize(self, lang):
         p = next(x for x in self.P.values() if x['slug'] == self.ref)
         s = open(os.path.join(self.root, self.path(self.ref, lang)), encoding='utf-8').read()
+        s = re.sub(r'<script type="application/ld\+json">\{"@context": "https://schema.org", "@type": "Product".*?</script>', '', s, flags=re.S)   # Product sxemi qəsdən yoxdur (qiymətsiz məhsul GSC-də xəta verir)
         reps = [
             (r'<title>.*?</title>', '<title>@TITLE@</title>'),
             (r'(<meta property="og:title" content=")[^"]*', r'\1@TITLE@'),
             (r'(<meta name="description" content=")[^"]*', r'\1@MD@'),
             (r'(<meta property="og:description" content=")[^"]*', r'\1@MD@'),
-            (r'<script type="application/ld\+json">\{"@context": "https://schema.org", "@type": "Product".*?</script>', '<script type="application/ld+json">@LDP@</script>'),
             (r'<script type="application/ld\+json">\{"@context": "https://schema.org", "@type": "BreadcrumbList".*?</script>', '<script type="application/ld+json">@LDB@</script>'),
             (r'(<ol class="crumbs">(?:<li>.*?</li>){2})<li>.*?</li><li aria-current="page">.*?</li>', r'\1@CRUMB@'),
             (r'<div class="plate">.*?</div>', '<div class="plate">@PLATE@</div>'),
