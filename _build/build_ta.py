@@ -154,6 +154,8 @@ def kat_row(pid, lang):
     codes = ' '.join(dict.fromkeys(S.d['scode'][s] for s, _ in listings(pid)))
     return S.row(p, lang, meta, f' data-s="{codes}" data-h="{html.escape(hay(pid), quote=True)}"')
 
+import guides
+GUIDES = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'guides.json'), encoding='utf-8'))
 total = len(S.P)
 for lang in ('az', 'ru'):
     d = '' if lang == 'az' else 'ru/'
@@ -171,6 +173,7 @@ for lang in ('az', 'ru'):
                        lambda m: m.group(1) + str(total if not m.group(2) else cnt(next(k for k, v in S.d['scode'].items() if v == m.group(2)))), s)
         if slug == 'index' and total != old_total:
             s = re.sub(rf'(?<![\d.]){old_total}(?![\d.])', str(total), s)
+        if slug in GUIDES: s = guides.apply(s, GUIDES[slug], lang, domain)
         s = index_counts(s)
         wr(fp, s, o)
 
@@ -189,11 +192,8 @@ prev = re.findall(r'<loc>([^<]+)</loc>', sm0)
 B = f'https://{domain}/'
 dead = {B + pre + S.path(slug, 'az') for pre in ('', 'ru/') for slug in changes.get('_removed_slugs', [])}
 prod_urls = {B + pre + p['slug'] + '.html' for p in S.P.values() for pre in ('', 'ru/')}
-locs = [u for u in prev if u not in dead and (u in prod_urls or os.path.exists(os.path.join(root, u[len(B):] or 'index.html')) or u.endswith('/'))]
-for pre in ('', 'ru/'):
-    new = [B + pre + S.P[i]['slug'] + '.html' for i in order if B + pre + S.P[i]['slug'] + '.html' not in locs]
-    pos = locs.index(B + 'ru/') if pre == '' and B + 'ru/' in locs else len(locs)
-    locs[pos:pos] = new
+# Məhsul səhifələri noindex-dir (tibbimarket.az ilə eyni mətn), ona görə sitemap-da yoxdur
+locs = [u for u in prev if u not in dead and u not in prod_urls and (os.path.exists(os.path.join(root, u[len(B):] or 'index.html')) or u.endswith('/'))]
 wr(smp, sm0[:sm0.index('<url>')] + ''.join(f'<url><loc>{u}</loc></url>' for u in locs) + '</urlset>\n', sm0)
 l = rd('llms.txt'); wr('llms.txt', re.sub(r'Məhsul sayı: \d+', f'Məhsul sayı: {total}', l), l)
 

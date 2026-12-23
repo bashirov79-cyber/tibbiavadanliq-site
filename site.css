@@ -395,3 +395,21 @@ button{cursor:pointer}
 .faq summary::after{content:"+";font-size:1.4em;line-height:1;color:var(--muted);flex:none;transition:transform .2s ease}
 .faq details[open] summary::after{transform:rotate(45deg)}
 .faq p{margin:0 0 18px;padding:0 2px;color:var(--muted);max-width:72ch}
+
+/* Müəssisə səhifələrinin mətni */
+section.guide{padding-top:28px}
+.guide p,.guide li{color:var(--ink-2);line-height:1.65;max-width:78ch}
+.guide p+p{margin-top:10px}
+.guide h2{font-size:clamp(22px,2.6vw,28px);margin:34px 0 14px}
+.guide h3{font-size:19px;font-weight:600;color:var(--ink);margin:0 0 10px}
+.guide ul+h3,.guide p+h3{margin-top:26px}
+.guide ul{list-style:disc;padding-left:20px;display:grid;gap:6px}
+.guide ul+p{margin-top:16px}
+.guide b{color:var(--ink);font-weight:600}
+.gtbl{margin-top:18px;max-width:980px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surface)}
+.gtbl table{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.5}
+.gtbl th,.gtbl td{padding:11px 16px;text-align:left;vertical-align:top;border-top:1px solid var(--line);overflow-wrap:break-word;hyphens:auto}
+.gtbl thead th{border-top:0;background:var(--tint);color:var(--ink);font-weight:600}
+.gtbl tbody th{width:32%;font-weight:600;color:var(--ink)}
+.gtbl td{color:var(--ink-2)}
+@media (max-width:540px){.gtbl th,.gtbl td{padding:9px 11px}.gtbl table{font-size:14.5px}.gtbl tbody th{width:36%}}

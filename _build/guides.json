@@ -1,0 +1,942 @@
+{
+ "hekim-kabineti": {
+  "az": {
+   "blocks": [
+    [
+     "p",
+     "Həkim kabinetinin təchizatı ixtisasdan asılıdır. Müayinə masası, stetoskop və işıq demək olar ki, hər otaqda lazımdır, qalan alətlər isə həkimin gündəlik işinə görə seçilir. Aşağıdakı cədvəl yeni kabinet açanda və ya köhnə avadanlığı yeniləyəndə siyahını tərtib etməyə kömək edir."
+    ],
+    [
+     "table",
+     [
+      [
+       "Kabinet",
+       "Adətən lazım olur"
+      ],
+      [
+       "Terapevt, ailə həkimi",
+       "Stetoskop, oto-oftalmoskop dəsti, pulsoksimetr, boyölçənli tərəzi, müayinə masası"
+      ],
+      [
+       "LOR",
+       "Otoskop, alın reflektoru, dörd motorlu LOR kreslosu, müayinə işığı"
+      ],
+      [
+       "Kardioloq",
+       "Kardioloji və ya rəqəmsal stetoskop, 3, 6 və ya 12 kanallı EKQ cihazı"
+      ],
+      [
+       "Pulmonoloq",
+       "Spirometr, pulsoksimetr, stetoskop"
+      ],
+      [
+       "Dermatoloq",
+       "Dermatoskop, Vud lampası, böyüdücü işıq"
+      ],
+      [
+       "Ginekoloq",
+       "Ginekoloji kreslo, kolposkop, güzgü, cib dopleri"
+      ],
+      [
+       "Prosedur otağı",
+       "Qanalma kreslosu, dərman şkafı, sistem asqısı, şirma"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "Sifarişdən əvvəl nəyi dəqiqləşdirmək lazımdır"
+    ],
+    [
+     "ul",
+     [
+      "<b>Otağın ölçüsü.</b> Tək motorlu müayinə masası 60 × 185 sm yer tutur, hündürlüyü 50–100 sm arasında dəyişir.",
+      "<b>Masanın idarəsi.</b> Mexaniki masada yalnız arxa hissə əl ilə tənzimlənir. Motorlu masada hündürlük pultla dəyişir, bu, yaşlı pasiyentlər üçün rahatdır.",
+      "<b>EKQ kanallarının sayı.</b> Çoxkanallı cihaz daha çox aparmanı bir səhifədə göstərir və qeydiyyatı sürətləndirir.",
+      "<b>Alətlərin qidalanması.</b> Batareyalı otoskop səyyar iş üçün, divar stansiyası isə daimi kabinet üçün əlverişlidir."
+     ]
+    ],
+    [
+     "faq",
+     "Bir neçə kabineti birdən təchiz etmək olar?",
+     "Bəli. Hər kabinet üçün ayrıca siyahı göndərin. Təklifdə məhsulları kabinetlər üzrə ayırırıq."
+    ],
+    [
+     "faq",
+     "Hansı model bizə uyğundur, bilmiriksə?",
+     "İxtisası, otağın ölçüsünü və təxmini büdcəni yazın. Bir neçə variant təklif edirik, seçim sizindir."
+    ],
+    [
+     "faq",
+     "Zəmanət var?",
+     "Bəli, ən azı 1 il. Bəzi məhsullarda daha uzundur."
+    ]
+   ],
+   "title": "Həkim kabineti üçün avadanlıq: siyahı və seçim",
+   "desc": "Terapevt, LOR, ginekoloq və kardioloq kabineti üçün stetoskop, otoskop, EKQ, müayinə masası və işıq. Siyahını seçin, bir sorğu ilə təklif alın."
+  },
+  "ru": {
+   "blocks": [
+    [
+     "p",
+     "Оснащение кабинета зависит от специальности врача. Кушетка, стетоскоп и светильник нужны почти везде, остальное подбирают под ежедневную работу. Таблица ниже поможет составить список для нового кабинета или замены старого оборудования."
+    ],
+    [
+     "table",
+     [
+      [
+       "Кабинет",
+       "Что обычно требуется"
+      ],
+      [
+       "Терапевт, семейный врач",
+       "Стетоскоп, набор отоскоп + офтальмоскоп, пульсоксиметр, весы с ростомером, смотровая кушетка"
+      ],
+      [
+       "ЛОР",
+       "Отоскоп, лобный рефлектор, ЛОР-кресло с 4 моторами, смотровой светильник"
+      ],
+      [
+       "Кардиолог",
+       "Кардиологический или цифровой стетоскоп, электрокардиограф на 3, 6 или 12 каналов"
+      ],
+      [
+       "Пульмонолог",
+       "Спирометр, пульсоксиметр, стетоскоп"
+      ],
+      [
+       "Дерматолог",
+       "Дерматоскоп, лампа Вуда, светильник-лупа"
+      ],
+      [
+       "Гинеколог",
+       "Гинекологическое кресло, кольпоскоп, зеркало, карманный допплер"
+      ],
+      [
+       "Процедурный кабинет",
+       "Кресло для забора крови, медицинский шкаф, стойка для капельницы, ширма"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "Что уточнить до заказа"
+    ],
+    [
+     "ul",
+     [
+      "<b>Размер помещения.</b> Кушетка с одним мотором занимает 60 × 185 см, высота меняется от 50 до 100 см.",
+      "<b>Управление кушеткой.</b> У механической вручную регулируется только спинка. У моторной высота меняется с пульта, это удобно пожилым пациентам.",
+      "<b>Число каналов ЭКГ.</b> Многоканальный аппарат показывает больше отведений на одной странице и ускоряет запись.",
+      "<b>Питание инструментов.</b> Отоскоп на батарейках удобен на выезде, настенная станция подходит для постоянного кабинета."
+     ]
+    ],
+    [
+     "faq",
+     "Можно оснастить сразу несколько кабинетов?",
+     "Да. Пришлите отдельный список на каждый кабинет, в предложении мы разделим товары по кабинетам."
+    ],
+    [
+     "faq",
+     "Что делать, если мы не знаем, какая модель подойдёт?",
+     "Напишите специальность, размер помещения и примерный бюджет. Мы предложим несколько вариантов, выбор за вами."
+    ],
+    [
+     "faq",
+     "Есть ли гарантия?",
+     "Да, не менее 1 года. На некоторые товары срок больше."
+    ]
+   ],
+   "title": "Оборудование для кабинета врача: список и выбор",
+   "desc": "Стетоскопы, отоскопы, ЭКГ, смотровые кушетки и светильники для кабинета терапевта, ЛОРа, гинеколога и кардиолога. Одно предложение на весь список."
+  }
+ },
+ "xestexana-ve-klinika": {
+  "az": {
+   "blocks": [
+    [
+     "p",
+     "Xəstəxana təchizatını şöbələrə bölərək planlamaq daha rahatdır: hər şöbənin öz iş rejimi və öz tələbləri var. Aşağıda hər şöbə üçün kataloqdakı əsas avadanlıq göstərilib. Siyahını bütöv xəstəxana üçün də, bir otaq üçün də tərtib etmək olar."
+    ],
+    [
+     "table",
+     [
+      [
+       "Şöbə",
+       "Əsas avadanlıq"
+      ],
+      [
+       "Palata",
+       "Mexaniki, iki və ya üç motorlu çarpayı, döşək, çarpayıyanı masa, sistem asqısı"
+      ],
+      [
+       "Reanimasiya",
+       "Dörd və ya beş motorlu çarpayı, reanimasiya arabası, defibrillyator, aspirator"
+      ],
+      [
+       "Əməliyyat və prosedur",
+       "Elektrokoaqulyator və elektrodlar, cərrahi aspirator, tavan və ya səyyar LED işıq"
+      ],
+      [
+       "Sterilizasiya",
+       "18 litrdən 800 litrə qədər avtoklavlar"
+      ],
+      [
+       "Diaqnostika",
+       "USM aparatı, EKQ cihazı, spirometr, neqatoskop"
+      ],
+      [
+       "Doğuş və ginekologiya",
+       "Döl monitoru, doppler, ginekoloji kreslo, kolposkop"
+      ],
+      [
+       "Dərman saxlanması",
+       "140, 250 və 400 litrlik tibbi soyuducu, dərman şkafı"
+      ],
+      [
+       "Pasiyentin daşınması",
+       "Transfer xərəyi, reanimasiya xərəyi, xəstə daşıma lifti"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "Seçimdə əsas fərqlər"
+    ],
+    [
+     "ul",
+     [
+      "<b>Çarpayı.</b> İki motorlu modeldə arxa və diz hissələri, üç motorluda həm də hündürlük pultla dəyişir. Dörd və beş motorlu modellər reanimasiya üçündür.",
+      "<b>Aspirator.</b> Hospi Plus modelində iki 4 litrlik banka və ayaq pedalı var. Akkumulyatorlu modellər pasiyentin daşınması zamanı işləyir.",
+      "<b>Avtoklav.</b> Həcmi gündəlik yükə görə seçilir: kiçik kabinet üçün 18–23 l, şöbə üçün 45–80 l, mərkəzi sterilizasiya üçün 280–800 l.",
+      "<b>Soyuducu.</b> Temperatur +2 ilə +15 °C arasında avtomatik saxlanır. Dərmanın saxlanma temperaturunu təlimatından yoxlayın."
+     ]
+    ],
+    [
+     "faq",
+     "Reanimasiya arabası dolu gəlir?",
+     "Xeyr, araba boş çatdırılır. Dərman və ləvazimatı şöbə öz qaydasına uyğun yerləşdirir. Defibrillyator və əl aspiratoru ayrıca seçilir."
+    ],
+    [
+     "faq",
+     "Döşəyi qeyri-standart ölçüdə almaq olar?",
+     "Bəli, xəstəxana çarpayısı üçün döşəklər sifariş ölçüsünə görə hazırlanır."
+    ],
+    [
+     "faq",
+     "Böyük siyahı üçün təklifi necə alırıq?",
+     "Məhsulları siyahıya əlavə edin və ya öz cədvəlinizi e-poçtla göndərin. Qiymət, mövcudluq və çatdırılma müddəti bir təklifdə göstərilir."
+    ]
+   ],
+   "title": "Xəstəxana və klinika üçün avadanlıq şöbələr üzrə",
+   "desc": "Palata, reanimasiya, əməliyyat, sterilizasiya və diaqnostika üçün çarpayı, aspirator, avtoklav, koaqulyator, USM. Siyahı üzrə kommersiya təklifi."
+  },
+  "ru": {
+   "blocks": [
+    [
+     "p",
+     "Оснащение больницы удобнее планировать по отделениям: у каждого свой режим работы и свои требования. Ниже показано основное оборудование из каталога. Список можно составить и для целой больницы, и для одного кабинета."
+    ],
+    [
+     "table",
+     [
+      [
+       "Отделение",
+       "Основное оборудование"
+      ],
+      [
+       "Палата",
+       "Механическая кровать или кровать с 2–3 моторами, матрас, прикроватный столик, стойка для капельницы"
+      ],
+      [
+       "Реанимация",
+       "Кровать с 4 или 5 моторами, реанимационная тележка, дефибриллятор, аспиратор"
+      ],
+      [
+       "Операционная и процедурная",
+       "Электрокоагулятор и электроды, хирургический аспиратор, потолочный или передвижной LED-светильник"
+      ],
+      [
+       "Стерилизация",
+       "Автоклавы от 18 до 800 литров"
+      ],
+      [
+       "Диагностика",
+       "УЗИ-аппарат, электрокардиограф, спирометр, негатоскоп"
+      ],
+      [
+       "Родильное отделение и гинекология",
+       "Фетальный монитор, допплер, гинекологическое кресло, кольпоскоп"
+      ],
+      [
+       "Хранение лекарств",
+       "Медицинский холодильник на 140, 250 или 400 литров, шкаф для лекарств"
+      ],
+      [
+       "Перемещение пациента",
+       "Каталка для перевозки, реанимационная каталка, подъёмник для пациента"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "Главные отличия при выборе"
+    ],
+    [
+     "ul",
+     [
+      "<b>Кровать.</b> В модели с двумя моторами с пульта меняются спинка и коленная секция, с тремя — ещё и высота. Модели с 4 и 5 моторами предназначены для реанимации.",
+      "<b>Аспиратор.</b> У Hospi Plus две банки по 4 литра и ножная педаль. Аккумуляторные модели работают во время перевозки пациента.",
+      "<b>Автоклав.</b> Объём выбирают по дневной нагрузке: 18–23 л для небольшого кабинета, 45–80 л для отделения, 280–800 л для центральной стерилизации.",
+      "<b>Холодильник.</b> Температура от +2 до +15 °C поддерживается автоматически. Условия хранения препарата проверяйте по инструкции."
+     ]
+    ],
+    [
+     "faq",
+     "Реанимационная тележка поставляется с наполнением?",
+     "Нет, тележка поставляется пустой. Препараты и расходные материалы отделение размещает по своим правилам. Дефибриллятор и ручной аспиратор выбираются отдельно."
+    ],
+    [
+     "faq",
+     "Можно заказать матрас нестандартного размера?",
+     "Да, матрасы для больничных кроватей изготавливаются по размеру заказчика."
+    ],
+    [
+     "faq",
+     "Как получить предложение на большой список?",
+     "Добавьте товары в список на сайте или пришлите свою таблицу по электронной почте. Цена, наличие и срок доставки будут указаны в одном предложении."
+    ]
+   ],
+   "title": "Оборудование для больницы и клиники по отделениям",
+   "desc": "Кровати, аспираторы, автоклавы, коагуляторы, УЗИ для палаты, реанимации, операционной и диагностики. Коммерческое предложение по вашему списку."
+  }
+ },
+ "tibb-menteqesi": {
+  "az": {
+   "blocks": [
+    [
+     "p",
+     "Müəssisənin tibb məntəqəsi üç iş görür: zədə zamanı ilk yardım, işçilərin növbədən əvvəl yoxlanması və sadə müayinə. Avadanlığı da bu üç işə görə seçmək rahatdır. Sahədə neçə nöqtə və neçə işçi varsa, siyahı ona görə böyüyür."
+    ],
+    [
+     "table",
+     [
+      [
+       "İş",
+       "Avadanlıq"
+      ],
+      [
+       "Sahədə ilk yardım",
+       "İş yeri üçün çanta, divar şkafı, avtomobil çantası"
+      ],
+      [
+       "Ürək dayanması",
+       "Avtomatik defibrillyator (AED), süni tənəffüs maskası, ambu kisəsi"
+      ],
+      [
+       "Ağır zədə",
+       "Bel taxtası, boyunluq, şina dəsti, turniket, qatlanan xərək"
+      ],
+      [
+       "Növbədən əvvəl yoxlama",
+       "Alkotester, müştüklər, narkotest"
+      ],
+      [
+       "Müayinə küncü",
+       "Müayinə masası, dərman şkafı, şirma, pulsoksimetr"
+      ],
+      [
+       "Oksigen",
+       "2, 5 və 10 litrlik balon, requlyator"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "Seçimdə kömək edən faktlar"
+    ],
+    [
+     "ul",
+     [
+      "<b>Çanta, yoxsa şkaf.</b> İş yeri çantası 32,2 × 24,2 × 12,2 sm ölçüdədir, həm divara bərkidilir, həm də götürülüb aparılır. Şkaf 45 × 30 × 10 sm ölçüdədir, 7 rəflidir və daimi nöqtə üçün uyğundur.",
+      "<b>Alkotester.</b> Çox işçini ardıcıl yoxlamaq üçün passiv Alcoscan daha sürətlidir. Dəqiq rəqəm lazımdırsa, müştüklü model seçilir. Drivesafe modellərində analiz 10 saniyədən az çəkir.",
+      "<b>Narkotest.</b> 5–11 parametrli testlər var. Drugwipe S nəticəni təxminən 5 dəqiqəyə göstərir.",
+      "<b>Defibrillyator.</b> Səsli və ya ekranlı göstərişlər istifadəçini addım-addım yönəldir. Yenə də işçilərə əvvəlcədən təlim keçmək lazımdır."
+     ]
+    ],
+    [
+     "faq",
+     "Tibb məntəqəsi üçün məcburi siyahı varmı?",
+     "Tələblər müəssisənin sahəsindən və işçi sayından asılıdır. Dəqiq siyahını əməyin mühafizəsi üzrə mütəxəssisinizdən alın, biz ona uyğun təklif hazırlayaq."
+    ],
+    [
+     "faq",
+     "Bir neçə sahəyə ayrı-ayrı çatdırılma olar?",
+     "Bəli. Ünvanları siyahıda göstərin. Regionlara çatdırılma ödənişlidir, qiyməti ünvana görə razılaşdırılır."
+    ],
+    [
+     "faq",
+     "Alkotester müştüklərini sonradan ayrıca almaq olar?",
+     "Bəli, müştüklər ayrıca satılır. Sifarişdə alkotesterin modelini yazın."
+    ]
+   ],
+   "title": "Müəssisənin tibb məntəqəsi üçün avadanlıq",
+   "desc": "Zavod, tikinti sahəsi və ofis üçün ilk yardım çantası və şkafı, defibrillyator, alkotester, narkotest, müayinə masası. Hesab-faktura ilə."
+  },
+  "ru": {
+   "blocks": [
+    [
+     "p",
+     "Медпункт предприятия решает три задачи: первая помощь при травме, проверка работников перед сменой и простой осмотр. Под них и удобно подбирать оборудование. Объём списка зависит от числа участков и работников."
+    ],
+    [
+     "table",
+     [
+      [
+       "Задача",
+       "Оборудование"
+      ],
+      [
+       "Первая помощь на участке",
+       "Аптечка для рабочего места, настенный шкаф, автомобильная аптечка"
+      ],
+      [
+       "Остановка сердца",
+       "Автоматический дефибриллятор (AED), маска для искусственного дыхания, мешок Амбу"
+      ],
+      [
+       "Тяжёлая травма",
+       "Спинальный щит, воротник, набор шин, турникет, складные носилки"
+      ],
+      [
+       "Проверка перед сменой",
+       "Алкотестер, мундштуки, наркотест"
+      ],
+      [
+       "Смотровой уголок",
+       "Кушетка, шкаф для лекарств, ширма, пульсоксиметр"
+      ],
+      [
+       "Кислород",
+       "Баллон на 2, 5 или 10 литров, регулятор"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "Что поможет выбрать"
+    ],
+    [
+     "ul",
+     [
+      "<b>Аптечка или шкаф.</b> Аптечка для рабочего места размером 32,2 × 24,2 × 12,2 см крепится на стену и легко снимается. Шкаф 45 × 30 × 10 см с 7 полками подходит для постоянного места.",
+      "<b>Алкотестер.</b> Для потоковой проверки быстрее пассивный Alcoscan. Если нужна точная цифра, выбирают модель с мундштуком. У моделей Drivesafe анализ занимает менее 10 секунд.",
+      "<b>Наркотест.</b> Есть тесты на 5–11 параметров. Drugwipe S показывает результат примерно через 5 минут.",
+      "<b>Дефибриллятор.</b> Прибор пошагово подсказывает действия. Всё же обучить работников нужно заранее."
+     ]
+    ],
+    [
+     "faq",
+     "Есть ли обязательный перечень для медпункта?",
+     "Требования зависят от отрасли и числа работников. Точный перечень уточните у специалиста по охране труда, а мы подготовим предложение по нему."
+    ],
+    [
+     "faq",
+     "Можно доставить на несколько объектов?",
+     "Да. Укажите адреса в списке. Доставка в регионы платная, цена согласуется по адресу."
+    ],
+    [
+     "faq",
+     "Можно ли потом докупить мундштуки?",
+     "Да, мундштуки продаются отдельно. Укажите в заказе модель алкотестера."
+    ]
+   ],
+   "title": "Оснащение медпункта предприятия: оборудование",
+   "desc": "Аптечки, дефибрилляторы, алкотестеры, наркотесты и кушетки для завода, стройки и офиса. Подбор по списку, оплата по счёту-фактуре."
+  }
+ },
+ "tecili-yardim-xidmeti": {
+  "az": {
+   "blocks": [
+    [
+     "p",
+     "Briqadanın avadanlığı yüngül, möhkəm və şəbəkədən asılı olmayan olmalıdır. Hər əşyanın maşında və çantada öz yeri olanda onu tapmağa vaxt itmir. Aşağıda avadanlıq çağırışdakı ardıcıllığa görə qruplaşdırılıb."
+    ],
+    [
+     "table",
+     [
+      [
+       "Mərhələ",
+       "Avadanlıq"
+      ],
+      [
+       "Tənəffüs yolu",
+       "Larinqoskop dəsti, ağızgenişləndirici, diltutan, əl və ya akkumulyatorlu aspirator"
+      ],
+      [
+       "Süni tənəffüs və oksigen",
+       "Ambu kisəsi və maskaları, Speed dəstləri, oksigen balonu, reduktor"
+      ],
+      [
+       "Ürək fəaliyyəti",
+       "Defibrillyator, pulsoksimetr"
+      ],
+      [
+       "Qanaxma",
+       "Turniket, sarğı qayçısı"
+      ],
+      [
+       "İmmobilizasiya",
+       "Boyunluq dəsti, onurğa immobilizatoru, vakuum şina, bel taxtası"
+      ],
+      [
+       "Daşınma",
+       "Kovşlu, təkərli, səbət və qatlanan xərəklər"
+      ],
+      [
+       "Çantalar",
+       "Gima dəstləri, boş Smart çantalar, ampula çantası"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "Seçimdə kömək edən faktlar"
+    ],
+    [
+     "ul",
+     [
+      "<b>Aspirator.</b> Super Vega 36 dəqiqədə 36 litr çəkir, akkumulyatorla təxminən 60 dəqiqə işləyir və maşının 12 V şəbəkəsinə qoşulur.",
+      "<b>Xərək.</b> Kovşlu xərək pasiyentin altına onu demək olar ki, tərpətmədən keçir. İki təkərli xərək dar dəhliz və pilləkən üçündür. Səbət xərək çətin relyefdə istifadə olunur.",
+      "<b>Boyunluq.</b> 6 ölçülü dəst bir çantada gəlir. Boyunluqlar rentgen şüasını keçirir.",
+      "<b>Çanta.</b> Gima dəstləri doludur. Smart çantalar isə boşdur: kiçik model 45 × 28 × 28 sm, böyük model 65 × 35 × 35 sm.",
+      "<b>Oksigen.</b> Balon 2, 5 və 10 litr həcmdə olur, manometrsiz verilir. Reduktor ayrıca seçilir."
+     ]
+    ],
+    [
+     "faq",
+     "Oksigen balonu dolu gəlir?",
+     "Xeyr, balon boş verilir. Onu yalnız ixtisaslaşmış məntəqədə doldurtmaq olar."
+    ],
+    [
+     "faq",
+     "Defibrillyatorlarda uşaq rejimi var?",
+     "Bəli, kataloqdakı 6 modelin hamısında uşaq rejimi var. Elektrodların növünü və yararlılıq müddətini sifarişdə dəqiqləşdirin."
+    ],
+    [
+     "faq",
+     "Bir maşını tam komplektləşdirmək olar?",
+     "Bəli. Briqadanın tipini və maşının modelini yazın. Siyahını birlikdə tərtib edək."
+    ]
+   ],
+   "title": "Təcili yardım maşını və briqada üçün avadanlıq",
+   "desc": "Defibrillyator, xərək, boyunluq, şina, akkumulyatorlu aspirator, oksigen və reanimasiya dəstləri. Briqada üçün siyahı üzrə bir təklif."
+  },
+  "ru": {
+   "blocks": [
+    [
+     "p",
+     "Оборудование бригады должно быть лёгким, прочным и не зависеть от сети. Когда у каждой вещи есть своё место в машине и в сумке, время на поиск не теряется. Ниже оборудование сгруппировано по порядку действий на вызове."
+    ],
+    [
+     "table",
+     [
+      [
+       "Этап",
+       "Оборудование"
+      ],
+      [
+       "Дыхательные пути",
+       "Набор ларингоскопа, роторасширитель, языкодержатель, ручной или аккумуляторный аспиратор"
+      ],
+      [
+       "Искусственное дыхание и кислород",
+       "Мешок Амбу и маски, наборы Speed, кислородный баллон, редуктор"
+      ],
+      [
+       "Работа сердца",
+       "Дефибриллятор, пульсоксиметр"
+      ],
+      [
+       "Кровотечение",
+       "Турникет, ножницы для повязок"
+      ],
+      [
+       "Иммобилизация",
+       "Набор воротников, спинальный иммобилизатор, вакуумные шины, спинальный щит"
+      ],
+      [
+       "Транспортировка",
+       "Ковшовые, колёсные, корзинчатые и складные носилки"
+      ],
+      [
+       "Сумки",
+       "Наборы Gima, пустые сумки Smart, сумка для ампул"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "Что поможет выбрать"
+    ],
+    [
+     "ul",
+     [
+      "<b>Аспиратор.</b> Super Vega 36 даёт 36 литров в минуту, работает от аккумулятора около 60 минут и подключается к сети автомобиля 12 В.",
+      "<b>Носилки.</b> Ковшовые подводят под пациента, почти не сдвигая его. Двухколёсные рассчитаны на узкие коридоры и лестницы. Корзинчатые применяют на сложном рельефе.",
+      "<b>Воротник.</b> Набор из 6 размеров поставляется в сумке. Воротники рентгенопрозрачны.",
+      "<b>Сумка.</b> Наборы Gima укомплектованы. Сумки Smart поставляются пустыми: малая 45 × 28 × 28 см, большая 65 × 35 × 35 см.",
+      "<b>Кислород.</b> Баллоны на 2, 5 и 10 литров поставляются без манометра. Редуктор выбирается отдельно."
+     ]
+    ],
+    [
+     "faq",
+     "Кислородный баллон приходит заправленным?",
+     "Нет, баллон поставляется пустым. Заправлять его можно только в специализированном пункте."
+    ],
+    [
+     "faq",
+     "Есть ли у дефибрилляторов детский режим?",
+     "Да, он есть у всех 6 моделей каталога. Тип электродов и срок их годности уточните при заказе."
+    ],
+    [
+     "faq",
+     "Можно полностью укомплектовать машину?",
+     "Да. Напишите тип бригады и модель машины. Список составим вместе."
+    ]
+   ],
+   "title": "Оборудование для скорой помощи и бригады",
+   "desc": "Дефибрилляторы, носилки, воротники, шины, аккумуляторные аспираторы, кислород и наборы для реанимации. Одно предложение на весь список бригады."
+  }
+ },
+ "reabilitasiya-merkezi": {
+  "az": {
+   "blocks": [
+    [
+     "p",
+     "Reabilitasiya mərkəzini açarkən əvvəl hansı prosedurların aparılacağını müəyyən etmək lazımdır: aparat seçimi bundan asılıdır. Kiçik kabinet bir kombinə aparatla başlaya bilər, böyük mərkəz isə hər üsul üçün ayrıca aparat qurur."
+    ],
+    [
+     "table",
+     [
+      [
+       "Üsul",
+       "Kataloqdakı aparatlar"
+      ],
+      [
+       "Elektroterapiya, əzələ stimulyasiyası",
+       "Chattanooga Physio, Rehab, Theta, Wireless Pro; T-One Medi Sport, T-One Coach"
+      ],
+      [
+       "Ultrasəs terapiyası",
+       "I-Tech UT2, Gima UTC2 (elektroterapiya ilə birgə)"
+      ],
+      [
+       "Lazer terapiyası",
+       "I-Tech LA 500"
+      ],
+      [
+       "Maqnitoterapiya",
+       "Mag 2000 Plus, Mag 3000"
+      ],
+      [
+       "TECAR terapiyası",
+       "CR 200, 2 zondla"
+      ],
+      [
+       "Limfodrenaj, kompressiya",
+       "4Max, LX7max, Doctor Life MK400"
+      ],
+      [
+       "İdman bərpası",
+       "Compex Fit və SP seriyaları"
+      ],
+      [
+       "Hərəkətə kömək",
+       "Əlil arabası, walker, rollator, xəstə daşıma lifti"
+      ],
+      [
+       "Otaq",
+       "Masaj masası, müayinə masası"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "Aparatları nə fərqləndirir"
+    ],
+    [
+     "ul",
+     [
+      "<b>Gima UTC2</b> ultrasəs və 2 kanallı elektroterapiyanı bir cihazda birləşdirir. Yer az olanda əlverişlidir.",
+      "<b>I-Tech UT2</b> 5 sm² və 1 sm² sahəli iki zondla gəlir, tezliyi 1 və ya 3 MHs seçilir.",
+      "<b>Mag 3000</b> iki müstəqil kanalla eyni vaxtda iki prosedur aparmağa imkan verir, 41 proqramı var. <b>Mag 2000 Plus</b>-da 35 proqram var.",
+      "<b>I-Tech LA 500</b> 500 mVt gücündə və 810 nm dalğa uzunluğunda işləyir.",
+      "<b>LX7max</b> qol, ayaq və qarın manjetləri ilə, <b>4Max</b> ayaq manjetləri ilə gəlir. Hər ikisində təzyiq 10–200 mm c. süt. aralığındadır."
+     ]
+    ],
+    [
+     "p",
+     "<b>Vacib:</b> fizioterapiyanın əks-göstərişləri var, məsələn, kardiostimulyator və hamiləlik. Proseduru və rejimi həkim təyin edir, aparatın təlimatına əməl olunmalıdır."
+    ],
+    [
+     "faq",
+     "Kiçik kabinet üçün haradan başlamaq olar?",
+     "Adətən kombinə ultrasəs və elektroterapiya aparatı, masaj masası və bir maqnitoterapiya aparatı kifayət edir. Qalanı pasiyent axınına görə əlavə olunur."
+    ],
+    [
+     "faq",
+     "Kataloqda olmayan aparatı soruşmaq olar?",
+     "Bəli. Modelin adını yazın. Tapa bildiyimizi və ya yaxın əvəzini təklif edirik."
+    ],
+    [
+     "faq",
+     "Aparatlara zəmanət var?",
+     "Bəli, ən azı 1 il. Bəzi modellərdə daha uzundur."
+    ]
+   ],
+   "title": "Reabilitasiya mərkəzi üçün avadanlıq və aparatlar",
+   "desc": "Fizioterapiya kabineti və reabilitasiya mərkəzi üçün elektroterapiya, ultrasəs, lazer, maqnit, TECAR və limfodrenaj aparatları. Təklif alın."
+  },
+  "ru": {
+   "blocks": [
+    [
+     "p",
+     "При открытии центра реабилитации сначала определяют, какие процедуры он будет проводить: от этого зависит выбор аппаратов. Небольшой кабинет может начать с одного комбинированного прибора, крупный центр ставит отдельный аппарат для каждого метода."
+    ],
+    [
+     "table",
+     [
+      [
+       "Метод",
+       "Аппараты в каталоге"
+      ],
+      [
+       "Электротерапия, стимуляция мышц",
+       "Chattanooga Physio, Rehab, Theta, Wireless Pro; T-One Medi Sport, T-One Coach"
+      ],
+      [
+       "Ультразвуковая терапия",
+       "I-Tech UT2, Gima UTC2 (вместе с электротерапией)"
+      ],
+      [
+       "Лазерная терапия",
+       "I-Tech LA 500"
+      ],
+      [
+       "Магнитотерапия",
+       "Mag 2000 Plus, Mag 3000"
+      ],
+      [
+       "TECAR-терапия",
+       "CR 200 с 2 зондами"
+      ],
+      [
+       "Лимфодренаж, компрессия",
+       "4Max, LX7max, Doctor Life MK400"
+      ],
+      [
+       "Спортивное восстановление",
+       "Серии Compex Fit и SP"
+      ],
+      [
+       "Помощь в движении",
+       "Инвалидная коляска, ходунки, роллатор, подъёмник для пациента"
+      ],
+      [
+       "Помещение",
+       "Массажный стол, смотровая кушетка"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "Чем отличаются аппараты"
+    ],
+    [
+     "ul",
+     [
+      "<b>Gima UTC2</b> объединяет ультразвук и 2-канальную электротерапию в одном приборе. Удобно, когда места мало.",
+      "<b>I-Tech UT2</b> идёт с двумя зондами площадью 5 см² и 1 см², частота 1 или 3 МГц.",
+      "<b>Mag 3000</b> с двумя независимыми каналами позволяет вести две процедуры одновременно, в нём 41 программа. В <b>Mag 2000 Plus</b> 35 программ.",
+      "<b>I-Tech LA 500</b> работает с мощностью 500 мВт и длиной волны 810 нм.",
+      "<b>LX7max</b> комплектуется манжетами для руки, ноги и живота, <b>4Max</b> — манжетами для ног. Давление у обоих 10–200 мм рт. ст."
+     ]
+    ],
+    [
+     "p",
+     "<b>Важно:</b> у физиотерапии есть противопоказания, например кардиостимулятор и беременность. Процедуру и режим назначает врач, инструкцию к аппарату нужно соблюдать."
+    ],
+    [
+     "faq",
+     "С чего начать небольшому кабинету?",
+     "Обычно достаточно комбинированного аппарата ультразвука и электротерапии, массажного стола и одного аппарата магнитотерапии. Остальное добавляют по мере роста потока."
+    ],
+    [
+     "faq",
+     "Можно спросить об аппарате, которого нет в каталоге?",
+     "Да. Напишите название модели. Предложим её, если сможем найти, или близкую замену."
+    ],
+    [
+     "faq",
+     "Есть ли гарантия на аппараты?",
+     "Да, не менее 1 года. На некоторые модели срок больше."
+    ]
+   ],
+   "title": "Оборудование для реабилитационного центра",
+   "desc": "Электротерапия, ультразвук, лазер, магнит, TECAR и лимфодренаж для кабинета физиотерапии и центра реабилитации. Запросите предложение."
+  }
+ },
+ "tedris-ve-telim": {
+  "az": {
+   "blocks": [
+    [
+     "p",
+     "Tədris avadanlığını fənnə və qrupun ölçüsünə görə seçirlər. Auditoriyada göstərmək üçün böyük və ya böyüdülmüş model lazımdır, tələbənin əlində işləməsi üçün isə hissələrə ayrılan model daha faydalıdır."
+    ],
+    [
+     "table",
+     [
+      [
+       "Fənn və ya təlim",
+       "Avadanlıq"
+      ],
+      [
+       "Ümumi anatomiya",
+       "Təbii ölçülü skelet, 16 hissəli torso, əzələ modeli"
+      ],
+      [
+       "Ürək-damar və tənəffüs",
+       "Ürək modelləri, 7 hissəli tənəffüs sistemi modeli"
+      ],
+      [
+       "Nevrologiya",
+       "Arteriyalı beyin modeli, baş və kəllə modelləri"
+      ],
+      [
+       "Göz və qulaq",
+       "5 və 6 dəfə böyüdülmüş göz, 3 dəfə böyüdülmüş qulaq modeli"
+      ],
+      [
+       "Ginekologiya, urologiya",
+       "Çanaq modelləri, hamiləlik çanağı, böyrək və prostat modelləri"
+      ],
+      [
+       "İlk yardım təlimi",
+       "Kompüterli, tam boylu CPR manekeni"
+      ],
+      [
+       "Müayinə vərdişləri",
+       "Stetoskoplar, otoskop və oftalmoskop dəstləri"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "Seçimdə kömək edən faktlar"
+    ],
+    [
+     "ul",
+     [
+      "<b>Skelet.</b> Tam model 180 sm hündürlükdə və təxminən 10 kq ağırlıqdadır, 5 rolikli dayaqda gəlir. Mini skelet təbii ölçünün yarısı qədərdir.",
+      "<b>Torso.</b> Hər iki torso 16 hissəlidir. Böyük model auditoriya üçün, yarım ölçülü mini torso masa üstündə iş üçün rahatdır.",
+      "<b>CPR manekeni.</b> Üç iş rejimi var: təlim, imitasiya qiymətləndirməsi və real qiymətləndirmə. Yad cismin çıxarılmasını da məşq etmək olur.",
+      "<b>Rəqəmsal stetoskop.</b> Littmann CORE səsi Eko tətbiqinə yazır, beləliklə, qrup eyni auskultasiyanı birlikdə dinləyə bilir."
+     ]
+    ],
+    [
+     "faq",
+     "Tenderə və ya büdcə sifarişinə sənəd verirsiniz?",
+     "Bəli, kommersiya təklifi və hesab-faktura təqdim olunur. Lazım olan formanı sorğuda göstərin."
+    ],
+    [
+     "faq",
+     "Tələbə qrupu üçün stetoskopları birlikdə almaq olar?",
+     "Bəli. Sayı və rəngləri yazın, bir təklifdə hesablayaq."
+    ],
+    [
+     "faq",
+     "Modellər hansı dildədir?",
+     "Bu, modeldən asılıdır. Açar və kitabçanın dilini sifarişdən əvvəl dəqiqləşdiririk."
+    ]
+   ],
+   "title": "Tibbi tədris üçün anatomik modellər və maneken",
+   "desc": "Universitet, kollec və təlim mərkəzi üçün skelet, torso, orqan modelləri, CPR manekeni və tələbə stetoskopları. Qrup üçün bir təklif."
+  },
+  "ru": {
+   "blocks": [
+    [
+     "p",
+     "Учебное оборудование выбирают по предмету и размеру группы. Для показа в аудитории нужна крупная или увеличенная модель, а для работы студента руками полезнее разборная."
+    ],
+    [
+     "table",
+     [
+      [
+       "Предмет или курс",
+       "Оборудование"
+      ],
+      [
+       "Общая анатомия",
+       "Скелет в натуральную величину, торс из 16 частей, модель мышц"
+      ],
+      [
+       "Сердечно-сосудистая и дыхательная системы",
+       "Модели сердца, модель дыхательной системы из 7 частей"
+      ],
+      [
+       "Неврология",
+       "Модель мозга с артериями, модели головы и черепа"
+      ],
+      [
+       "Глаз и ухо",
+       "Глаз с увеличением 5x и 6x, ухо с увеличением 3x"
+      ],
+      [
+       "Гинекология, урология",
+       "Модели таза, таз при беременности, модели почки и простаты"
+      ],
+      [
+       "Обучение первой помощи",
+       "Компьютерный манекен для СЛР в полный рост"
+      ],
+      [
+       "Навыки осмотра",
+       "Стетоскопы, наборы отоскопов и офтальмоскопов"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "Что поможет выбрать"
+    ],
+    [
+     "ul",
+     [
+      "<b>Скелет.</b> Полная модель высотой 180 см весит около 10 кг и стоит на опоре с 5 роликами. Мини-скелет вдвое меньше натурального размера.",
+      "<b>Торс.</b> Оба торса состоят из 16 частей. Большой удобен для аудитории, мини-торс в половину размера — для работы за столом.",
+      "<b>Манекен для СЛР.</b> Три режима: обучение, оценка на имитации и реальная оценка. Можно отрабатывать и удаление инородного тела.",
+      "<b>Цифровой стетоскоп.</b> Littmann CORE записывает звук в приложение Eko, поэтому группа может вместе слушать одну аускультацию."
+     ]
+    ],
+    [
+     "faq",
+     "Вы даёте документы для тендера или бюджетной закупки?",
+     "Да, предоставляем коммерческое предложение и счёт-фактуру. Нужную форму укажите в запросе."
+    ],
+    [
+     "faq",
+     "Можно заказать стетоскопы на всю группу?",
+     "Да. Напишите количество и цвета, рассчитаем в одном предложении."
+    ],
+    [
+     "faq",
+     "На каком языке модели?",
+     "Это зависит от модели. Язык ключа и буклета уточняем до заказа."
+    ]
+   ],
+   "title": "Анатомические модели и манекены для обучения",
+   "desc": "Скелеты, торсы, модели органов, манекен для СЛР и стетоскопы для университета, колледжа и учебного центра. Одно предложение на группу."
+  }
+ }
+}
